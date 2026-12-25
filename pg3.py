@@ -1,0 +1,5 @@
+name=input("Enter your name:")
+dob=int(input("Enter dob:"))
+print("WELCOME",name)
+age=(2026 - dob)
+print(age)
